@@ -1,0 +1,8 @@
+timestamp,event_id,computer,account,source_ip,process,details
+2026-11-28T09:01:00,4625,LAB-PC,jsmith,192.0.2.44,,Bad password
+2026-11-28T09:01:10,4625,LAB-PC,jsmith,192.0.2.44,,Bad password
+2026-11-28T09:01:20,4625,LAB-PC,jsmith,192.0.2.44,,Bad password
+2026-11-28T09:02:00,4740,LAB-PC,jsmith,192.0.2.44,,Account locked
+2026-11-28T09:10:00,4104,LAB-PC,admin,,,EncodedCommand observed in script block
+2026-11-28T09:15:00,1102,LAB-PC,admin,,,The audit log was cleared
+2026-11-28T09:20:00,4624,LAB-PC,jsmith,192.0.2.44,,Successful logon
